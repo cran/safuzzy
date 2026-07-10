@@ -1,0 +1,10 @@
+citHeader("To cite this package, use:")
+bibentry(
+  bibtype = "Article",
+  title = "safuzzy: Stability Analysis with Fuzzy logic",
+  author = c(person("Douglas", "Maciel")),
+  journal = "R package",
+  year = 2025,
+  doi = "10.5281/zenodo.15419945",
+  note = "Package available in: https://github.com/douglasomaciel/safuzzy"
+)
